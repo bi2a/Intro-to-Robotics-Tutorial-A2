@@ -1,0 +1,51 @@
+ENVT0100,LM:2026/11/24 03:18:38:196,DS:0000001146,CS:19736,MA:00-30-64-28-EB-73,EI:           
+General {
+	sDate="2026/11/24 03:18:37:934"
+	sVersion="7. 5. 0. 9"
+	sSerial="022525"
+	nFileVersion=200
+	nMnpCount=1
+	nCurrentMnpNo=1
+	nPrjFileCount=7
+	nPCInfoFileCount=0
+	nRcType=3
+	nControllerType=1
+	sController=""
+	nHwInfo=327688
+	nETX=5
+	nEnableDU1=0
+	nEnableDU2=0
+	nEnableDU3=0
+	nPRM=1580609587
+	nMCD=33
+}
+Files {
+	sF000="/Mounted Volume/InitFileSrc.txt"
+	sF001="/HealthRBnew.bin"
+	sF002="/MaintenanceSetting.dat"
+	sF003="/CurrentMnp01.PRM"
+	sF004="/Mounted Volume/System/MCSys01.MCD"
+}
+PrjFiles {
+	sF000="/Temp/Project/Main.prg"
+	sF001="/Temp/Project/robot1.pts"
+	sF002="/Temp/Project/Stacking_GroupA2.sprj"
+	sF003="/Temp/Project/IOLabels.dat"
+	sF004="/Temp/Project/UserErrors.dat"
+	sF005="/Temp/Project/Stacking_GroupA2.vis"
+	sF006="/Temp/Project/Stacking_GroupA2.obj"
+}
+Robot {
+	Robot01 {
+		sMnpModel="C4-A601S"
+		nJointType01=65537
+		nJointType02=65538
+		nJointType03=65539
+		nJointType04=65540
+		nJointType05=65541
+		nJointType06=65542
+		nJointType07=0
+		nJointType08=0
+		nJointType09=0
+	}
+}
