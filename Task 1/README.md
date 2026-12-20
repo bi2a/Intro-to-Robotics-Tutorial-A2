@@ -19,7 +19,7 @@ For each part, the robot runs the same cycle:
 3. **Place** the part in its assigned pocket in the tray.
 4. **Repeat** until the 3 tokens and 3 blocks are in their pockets.
 
-Since each stack gets shorter after every pick, the pick height is adjusted on each iteration. Between steps the robot returns to the safe position (`Retract_Safe`) to avoid collisions with the fixtures.
+Since each stack gets shorter after every pick, the pick height is adjusted on each iteration. 
 
 ## Base program and our changes
 
@@ -86,20 +86,12 @@ Other changes: [tool delays, offsets, etc.]
 4. **Simulator:** open the Simulator window and run `main`.
 5. **Real robot:** check that the taught points match your cell and run at low speed first.
 
-## Results
-
-- Parts moved: 3 tokens + 3 blocks
-- Cycle time: [XX s]
-- Failed attempts: [none / describe]
-
-## Challenges and solutions
-
-- [E.g. alignment station: part not centered → adjusted wait time]
-- [E.g. stack height changing after each pick → height offset per iteration]
 
 ## Authors
 
-- [Name 1]
-- [Name 2]
+- Bianca Garay
+- Cristhian Guerreño
+- Tamara Id
+- Alma Segovia
 
-Course: Introduction to Robotics – [University / Year]
+Course: Introduction to Robotics – NTUST / 2026
