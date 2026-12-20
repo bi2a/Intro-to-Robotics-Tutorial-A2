@@ -2,10 +2,6 @@
 
 Introduction to Robotics – Tutorial · Epson RC+
 
-| Real robot | RC+ simulator (14/12) |
-|:---:|:---:|
-| <img src="media/task1_real.gif" width="260"> | <img src="media/task1_sim.gif" width="400"> |
-
 ## Goal
 
 Move 3 tokens and 3 blocks from the stacks in the infeed to their own pockets in the tray. Every part goes through the alignment station first, so it is centered on the nozzle before it is placed.
