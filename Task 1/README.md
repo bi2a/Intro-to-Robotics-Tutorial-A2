@@ -76,8 +76,8 @@ Fend
 
 | Resource | Link |
 |---|---|
-| 🎥 Real robot video | [Watch on YouTube]((https://youtu.be/bWXKfAI9gy4?si=PNPuh6KUF80pVyn5)) |
-| 🖥️ Simulation video | [Watch on YouTube]((https://youtu.be/nG1YV3mbdVw?si=VWqdF_goNt5eUo4l)) |
+| 🎥 Real robot video | [Watch on YouTube](https://youtu.be/bWXKfAI9gy4?si=PNPuh6KUF80pVyn5) |
+| 🖥️ Simulation video | [Watch on YouTube](https://youtu.be/nG1YV3mbdVw?si=VWqdF_goNt5eUo4l) |
 
 ## How to run
 
