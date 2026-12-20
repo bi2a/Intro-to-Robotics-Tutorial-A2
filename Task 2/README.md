@@ -78,17 +78,14 @@ Fend
 ## Results
 
 - Parts stacked: 20 (10 tokens + 10 blocks)
-- Cycle time: [XX s]
-- Failed attempts: [none / describe]
-
-## Challenges and solutions
-
-- [E.g. stack stability: parts falling → lower SpeedS and AccelS]
-- [E.g. stack height growing → height offset per part]
+- Cycle time: [31.38 s]
+- Failed attempts: [none]
 
 ## Authors
 
-- [Name 1]
-- [Name 2]
+- Bianca Garay
+- Cristhian Guerreño
+- Tamara Id
+- Alma Segovia
 
-Course: Introduction to Robotics – [University / Year]
+Course: Introduction to Robotics – NTUST / 2026
