@@ -15,11 +15,10 @@ The robot takes the parts from each feeder and builds a single stack at the fina
 3. **Place** the part on top of the stack. The place height increases with every part, since the stack gets taller.
 4. **Repeat** until all 20 parts are stacked (5 tokens + 5 blocks from feeder 1, and 5 tokens + 5 blocks from feeder 2).
 
-Stacking order: [e.g. alternating token / block, or all of feeder 1 first and then feeder 2].
 
-## Base program and our changes
+## Program
 
-The base program was given by the course. We imported it into Epson RC+ and adapted it to our own cell, mainly by **teaching the points on our fixtures**.
+The program was **written entirely by our group** from scratch in Epson RC+ (SPEL+). It is organized in functions, starting with `Robot_Setup`, which configures the robot before the stacking cycle begins.
 
 ### Taught points
 
@@ -33,9 +32,7 @@ Each feeder has its own local coordinate system, so the pick points are stored r
 | 3 | `Block2_Point` | 2 | Block pick position at feeder 2 |
 | 4 | `Token2_Point` | 2 | Token pick position at feeder 2 |
 
-All points use the same arm configuration: `Righty`, `Above`, `NoFlip`.
-
-Points are stored in `robot1.pts`.
+All points use the same arm configuration: `Righty`, `Above`, `NoFlip`. Points are stored in `robot1.pts`.
 
 ### Robot setup
 
@@ -57,10 +54,8 @@ Fend
 |---|---|---|
 | `Power High` | – | High power mode enabled |
 | `Speed` / `Accel` | 100 / 100, 100 | Point-to-point (PTP) motion at full speed and acceleration |
-| `SpeedS` / `AccelS` | 500 / 5000 | Speed and acceleration for straight-line (CP) motion, lower than in Task 1 for a more careful stacking |
+| `SpeedS` / `AccelS` | 500 / 5000 | Speed and acceleration for straight-line (CP) motion, kept moderate so the stack stays stable |
 | `Tool 1` | – | Tool definition for the nozzle |
-
-Other changes: [tool delays, offsets, stack height increment, etc.]
 
 ## Files
 
@@ -68,8 +63,8 @@ Other changes: [tool delays, offsets, stack height increment, etc.]
 |---|---|
 | 📁 Full project (ZIP) | [Stacking_GroupA2.zip](Stacking_GroupA2.zip) |
 | 🧩 HMI project | [HMI_task1_2.emtp](HMI_task1_2.emtp) |
-| 🎥 Real robot video | [Watch on YouTube](https://youtu.be/PEGAR_LINK_VIDEO) |
-| 🖥️ Simulation video | [Watch on YouTube](https://youtu.be/PEGAR_LINK_SIMULACION) |
+| 🎥 Real robot video | [Watch on YouTube](https://youtube.com/shorts/a9YpAPl2PuY?si=aGBVD5-gcm2ksyDJ)|
+| 🖥️ Simulation video | [Watch on YouTube](https://youtu.be/xTSVXoWwXCc?si=odyUkRLpe50j4WZg) |
 | ⬇️ Real robot video (MP4 file) | [Stacking_Video_GroupA2.mp4](Stacking_Video_GroupA2.mp4) |
 
 ## How to run
