@@ -72,11 +72,11 @@ Other changes: [tool delays, offsets, etc.]
 
 | Resource | Link |
 |---|---|
-| 📁 Full project (ZIP) | [task1_project.zip](link) |
-| 📄 Main program | [Main.prg](link) |
-| 📍 Points file | [points.pts](link) |
-| 🎥 Real robot video | [task1_real.mp4](link) |
-| 🖥️ Simulation video | [task1_sim.mp4](link) |
+| 📁 Full project (ZIP) | [PickAndPlace_GroupA2.zip](PickAndPlace_GroupA2.zip) |
+| 🧩 HMI project | [HMI_task1_2.emtp](HMI_task1_2.emtp) |
+| 🎥 Real robot video | [PickandPlace_Video_GroupA2.mp4](PickandPlace_Video_GroupA2%20(2).mp4) |
+| 🖥️ Simulation | [Simulation.md](Simulation.md) |
+| 📺 Video page | [VIDEO.md](VIDEO.md) |
 
 ## How to run
 
