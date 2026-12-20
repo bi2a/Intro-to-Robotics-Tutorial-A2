@@ -66,7 +66,6 @@ Fend
 | `SpeedS` / `AccelS` | 1500 / 10000 | Speed and acceleration for straight-line (CP) motion |
 | `Tool 1` | – | Tool definition for the nozzle |
 
-Other changes: [tool delays, offsets, etc.]
 
 ## Files
 
