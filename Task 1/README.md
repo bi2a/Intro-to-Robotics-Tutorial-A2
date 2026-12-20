@@ -72,6 +72,12 @@ Fend
 | 🎥 Real robot video | [PickandPlace_Video_GroupA2.mp4](PickandPlace_Video_GroupA2%20(2).mp4) |
 | 🖥️ Simulation | [Simulation.md](Simulation.md) |
 | 📺 Video page | [VIDEO.md](VIDEO.md) |
+## Video Links
+
+| Resource | Link |
+|---|---|
+| 🎥 Real robot video | [Watch on YouTube]([https://youtu.be/PEGAR_LINK_VIDEO](https://youtu.be/bWXKfAI9gy4?si=PNPuh6KUF80pVyn5)) |
+| 🖥️ Simulation video | [Watch on YouTube]([https://youtu.be/PEGAR_LINK_SIMULACION](https://youtu.be/nG1YV3mbdVw?si=VWqdF_goNt5eUo4l)) |
 
 ## How to run
 
