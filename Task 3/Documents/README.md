@@ -37,7 +37,6 @@ The system uses an external **24 V** power supply.
 | Y 1 | 23 | 12 |
 | Y 2 | 24 | 13 |
 
-The current program does not read these inputs.
 
 ## Solenoids
 
@@ -48,7 +47,6 @@ The current program does not read these inputs.
 | 4 | 43 | 11 | `TOKEN_CILINDER` | Token prize cylinder |
 | `[CHECK]` | `[CHECK]` | 10 | `BLOCK_CILINDER` | Block prize cylinder |
 
-`[CHECK]`: the code uses outputs 8, 10 and 11, but the previous version of this table listed 8, 9 and 11. Confirm the real wiring of the block cylinder (output 10) and update the diagram if needed.
 
 ## Full I/O used by the program
 
