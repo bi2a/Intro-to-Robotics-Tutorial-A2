@@ -4,10 +4,10 @@ Electrical documentation for the sorting prize machine.
 
 ## Wiring diagram
 
-<img width="1300" height="760" alt="WhatsApp Image 2026-12-10 at 14 19 26" src="https://github.com/user-attachments/assets/8ed92685-397f-447c-89ef-70cd1ca895ed" />
+![Wiring Diagram]<img width="1300" height="760" alt="WhatsApp Image 2026-12-10 at 14 19 26" src="https://github.com/user-attachments/assets/8ed92685-397f-447c-89ef-70cd1ca895ed" />
 
 
-Editable source: [circuit.cddx.zip]((Documents/circuit.cddx.zip)) (Circuit Diagram)
+Editable source: [Circuit Diagram](Documents/circuit.cddx.zip) (Circuit Diagram)
 
 ## Power supply
 
