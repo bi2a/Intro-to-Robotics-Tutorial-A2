@@ -1,4 +1,4 @@
-# Task 3 – Sorting Prize Machine
+# Task 3 – Bending Machine
 
 Introduction to Robotics – Tutorial · Epson RC+
 
