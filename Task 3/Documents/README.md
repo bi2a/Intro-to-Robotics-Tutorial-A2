@@ -4,7 +4,7 @@ Electrical documentation for the sorting prize machine.
 
 ## Wiring diagram
 
-![Wiring diagram](wiring_diagram.png)
+![Wiring diagram](<img width="1300" height="760" alt="WhatsApp Image 2026-12-10 at 14 19 26" src="https://github.com/user-attachments/assets/44aaa386-a4ff-4f15-bc27-11f419b6daef" />)
 
 Editable source: [wiring_diagram.cddx](wiring_diagram.cddx) (Circuit Diagram)
 
