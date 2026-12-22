@@ -13,7 +13,7 @@ Photos, GIFs and videos of the sorting prize machine.
 
 | File name | Shows |
 |---|---|
-| `full_setup.jpg` | The whole cell: robot, input box, sorting box and prize station |
+| `Full_Setup.jpg` | The whole cell: robot, input box, sorting box and prize station |
 | `sorting_box.jpg` | The two ramps, block rails and token hole |
 | `prize_station.jpg` | Prize ramps, cylinders and restock boxes |
 | `hmi_screen.jpg` | HMI buttons, counters and alarms |
