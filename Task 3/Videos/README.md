@@ -17,7 +17,6 @@ The robot cell with the sorting box, the two prize ramps with their cylinders an
 | [Tokens_Restocked.mp4](Tokens_Restocked.mp4) | The robot refills the token prize ramp from the restock box |
 | [ErrorHandling_TokenStockEmpty.mp4](ErrorHandling_TokenStockEmpty.mp4) | Alarm shown on the HMI when the token prizes run out, and the Reset |
 
-`[CHECK: adjust each description to what the video really shows]`
 
 ## Online versions
 
