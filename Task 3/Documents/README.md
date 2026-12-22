@@ -43,9 +43,9 @@ The system uses an external **24 V** power supply.
 | Solenoid | Robot pin | Output | Name in code | Function |
 |---|:-:|:-:|---|---|
 | 1 | 29 | 8 | `nozzle` | Suction cup |
-| 2 | 30 | 9 | `[CHECK]` | `[CHECK: not used by the program]` |
+| 2 | 30 | 9 | – | Wired, not used by the program |
+| `[N]` | `[pin]` | 10 | `BLOCK_CILINDER` | Block prize cylinder |
 | 4 | 43 | 11 | `TOKEN_CILINDER` | Token prize cylinder |
-| `[CHECK]` | `[CHECK]` | 10 | `BLOCK_CILINDER` | Block prize cylinder |
 
 
 ## Full I/O used by the program
