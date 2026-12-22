@@ -42,14 +42,11 @@ Single window titled **BENDING MACHINE – Token and Block Distribution System**
 | 4 | TOKEN STOCK NOT DETECTED |
 | 5 | BLOCK STOCK NOT DETECTED |
 
-The texts must match the table above. If the code adds an alarm, add its text here too.
 
 ## Connection
-
-- **HMI model:** MT8071iP / MT8072iP series, 800 × 480 `[CHECK: confirm the exact model]`
-- **Controller:** Epson robot controller, IP `192.168.50.3` `[CHECK]`
-- **Protocol:** `[CHECK: e.g. Modbus TCP]`
-- **HMI IP:** `[CHECK]`
+- **Controller:** Epson robot controller, IP `192.168.50.3` 
+- **Protocol:** Modbus TCP
+- **HMI IP:** 192.168.50.2
 
 The buttons write the memory bits 513–518 of the controller, and the display objects read the output words 32–35 that the program writes in `HMI_Task`.
 
