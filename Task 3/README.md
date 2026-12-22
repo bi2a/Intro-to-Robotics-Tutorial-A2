@@ -221,7 +221,6 @@ The work cycle (`Run_Cycle`) runs as its own task (task 3). This lets the HMI ac
 
 ## Known limitations
 
-- **Gripper sensors:** they are wired but not read by the program.
 - **After Stop:** the suction cup is not released, so a part can stay on the nozzle. The return to `safe` is a point-to-point move from wherever the robot stopped.
 - **Pause timing:** a long pause while waiting for an item can delay the next check.
 
