@@ -1,6 +1,6 @@
 # Task 3 – Documents
 
-Electrical documentation for the sorting prize machine.
+Electrical documentation for the bending machine.
 
 ## Wiring diagram
 
