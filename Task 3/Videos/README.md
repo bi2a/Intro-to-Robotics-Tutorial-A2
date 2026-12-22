@@ -8,10 +8,6 @@
 
 The robot cell with the sorting box, the two prize ramps with their cylinders and sensors, the restock boxes and the star platform.
 
-### CAD setup
-
-![CAD setup](Cad_Setup.jpeg)
-
 ## Videos
 
 | Video | What it shows |
