@@ -7,7 +7,7 @@ Electrical documentation for the sorting prize machine.
 <img width="1300" height="760" alt="WhatsApp Image 2026-12-10 at 14 19 26" src="https://github.com/user-attachments/assets/8ed92685-397f-447c-89ef-70cd1ca895ed" />
 
 
-Editable source: [Circuit Diagram](Task_3/Documents/circuit.cddx.zip)
+Editable source: [Circuit Diagram](circuit.cddx.zip)
 
 ## Power supply
 
