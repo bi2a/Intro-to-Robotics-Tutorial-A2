@@ -28,15 +28,6 @@ The system uses an external **24 V** power supply.
 | Token prize | 40 | 21 | `TOKEN_STOCK` |
 | Block prize | 41 | 22 | `BLOCK_STOCK` |
 
-## Gripper sensors
-
-| Sensor | Robot pin | Input |
-|---|:-:|:-:|
-| X 1 | 19 | 8 |
-| X 2 | 20 | 9 |
-| Y 1 | 23 | 12 |
-| Y 2 | 24 | 13 |
-
 
 ## Solenoids
 
