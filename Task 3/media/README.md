@@ -1,6 +1,6 @@
 # Task 3 – Media
 
-Photos, GIFs and videos of the sorting prize machine.
+Photos, GIFs and videos of the bending machine.
 
 ## Videos
 
