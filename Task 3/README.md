@@ -24,7 +24,7 @@ The box has two ramps, one above the other.
 | Upper | Rails guide the **block** to the end of the ramp |
 | Lower | The **token** falls through a circular hole in the upper ramp and slides down |
 
-Each ramp has an inductive proximity sensor at its end. The current program reads only the block sensor: if no block is detected within about 3 s, the item is treated as a token.
+Each ramp has an inductive proximity sensor at its end.
 
 ## Prize station
 
