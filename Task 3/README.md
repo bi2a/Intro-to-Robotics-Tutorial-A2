@@ -144,10 +144,6 @@ After alarms 3–5 are reset, the robot waits for a new item. No prize is given 
 4. Check that the taught points and I/O numbers match your cell, and test at low speed first.
 5. Run `main`, then press **Start** on the HMI.
 
-## Known limitations
-
-- The token sensor is not read, so a stuck token is not detected.
-- A block that jams before reaching its sensor is treated as a token.
 
 ## Authors
 
